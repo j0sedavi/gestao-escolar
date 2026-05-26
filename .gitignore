@@ -1,0 +1,24 @@
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Dependencias
+/vendor/
+
+# Logs e temporarios
+*.log
+*.tmp
+*.cache
+.phpunit.result.cache
+
+# Sistema operacional / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Arquivos de publicacao local
+/.ftpquota
+/error_log
