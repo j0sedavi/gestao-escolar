@@ -5,7 +5,7 @@
 
 # Dependencias
 /vendor/
-
+.agents
 # Logs e temporarios
 *.log
 *.tmp
